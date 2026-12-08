@@ -62,10 +62,11 @@ class MainActivity : AppCompatActivity() {
         ))
 
         errorScreen = buildErrorScreen()
+        errorScreen.visibility = View.GONE
         root.addView(errorScreen, LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.MATCH_PARENT
-        ).apply { visibility = LinearLayout.GONE })
+        ))
 
         setContentView(root)
 
@@ -114,7 +115,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun retryLoad() {
-        errorScreen.visibility = LinearLayout.GONE
+        errorScreen.visibility = View.GONE
         webView.visibility = View.VISIBLE
         webView.reload()
     }
@@ -158,7 +159,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         override fun onPageFinished(view: WebView, url: String) {
-            loadingScreen.visibility = LinearLayout.GONE
+            loadingScreen.visibility = View.GONE
             progressBar.visibility = View.GONE
         }
 
