@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aether OS</string>
+    <string name="loading">Загрузка…</string>
+    <string name="error_title">Не удалось загрузить Aether OS. Проверьте подключение к сети.</string>
+    <string name="retry">Повторить</string>
+</resources>
